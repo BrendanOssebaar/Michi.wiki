@@ -2,6 +2,6 @@
 
 ## Here are our documents
 
-- technichal document
+- [Technical Document](https://github.com/BrendanOssebaar/Michi/wiki/Technical-document)
 
 - art document
