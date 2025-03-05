@@ -1,6 +1,6 @@
 # artists
 
-- Mara:
+- Mara: Character artist
 - Nomi:
 - Shelly:
 - Tugba:
