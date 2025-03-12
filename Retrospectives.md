@@ -29,3 +29,9 @@
 -	Communicatie en feedback vragen.
 ## Sprint doel sprint 2:
 - Game polishen, sanity bar implementeren, audio implementeren en het inventory system implementeren.
+
+
+# feedback sprintreview 1
+- minder focus leggen op wie wat heeft gedaan.
+- meer focus leggen op uitleg van de gameplay.
+- meer gameplay laten zien.
