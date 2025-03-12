@@ -9,4 +9,13 @@
 # developers
 
 - Kishan: Developer
-- Brendan: lead developer, Gitmaster
+- Brendan: Lead developer & Gitmaster
+
+## wie heeft wat gedaan?
+- Kishan: Movement, Light systeem, Inventory systeem, Sanity systeem
+- Brendan: Room transitions, Random room systeem, Michi
+- Mara: Main character
+- Nomi: Schimmen
+- Shelly: Kamers
+- Tugba: User interface
+- Yara: Michi
